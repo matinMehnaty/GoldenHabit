@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">عادت طلایی</string>
+    <string name="title">عادت ها</string>
+    <string name="underPhotoText">هنوز هیچ عادتی اضافه نکردی، یکی بساز و شروع کن!</string>
+    <string name="addHabitTitle">عادت جدید خود را وارد کنید</string>
+    <string name="habitTextFieldHolder">عادت</string>
+    <string name="errorEnterField">لطفا این فیلد را پر کنید</string>
+    <string name="habitPurpose">هدف عادت</string>
+    <string name="motivationQuote">جمله انگیزشی</string>
+    <string name="countLabel">تعداد تکرار</string>
+    <string name="labelCountTimes">بار</string>
+    <string name="optionItemRepetition1">یک روز یک بار</string>
+    <string name="optionItemRepetition2">دو روز یک بار</string>
+    <string name="optionItemRepetition3">سه روز یک بار</string>
+    <string name="labelrepetitionInterval">فاصله ی تکرار</string>
+    <string name="ButtonAddHabitText">اضافه کردن عادت جدید</string>
+    <string name="succesAddNewHabit">عادت جدید با موفقیت ذخیره شد</string>
+    <string name="AddDateHomeText">"زمان اضافه شدن "</string>
+    <string name="ChangeTimeTextHome">آخرین انجام</string>
+    <string name="editHabitButtonText">ویرایش عادت</string>
+    <string name="increaseCountDoBtn">امروز انجامش دادم</string>
+    <string name="cantIncreaseCount">امروز انجامش دادی. فردا دوباره انجامش بده</string>
+    <string name="titleDialogBreakHabit">عادت شکسته شد!</string>
+    <string name="okDialogRestart">شروع دوباره</string>
+    <string name="congradsTitleDialog">آفرین! 🎉</string>
+    <string name="wellDownAndKeep">تو تونستی این عادت را تو خودت ایجاد کنی! عالیه . ادامه بده</string>
+    <string name="thanksButtonText">مرسی! 😊</string>
+    <string name="resetHabitCount">تعداد انجام عادت شما صفر شد</string>
+    <string name="increaseDoCountHabit">تعداد انجام عادت شما افزایش یافت!</string>
+    <string name="editYourHabit">عادت شما ویرایش شد</string>
+    <string name="delete">حذف عادت</string>
+    <string name="deleteYourHabit">عادت شما حذف شد</string>
+    <string name="cancle">لغو</string>
+    <string name="deleteText">حذف</string>
+    <string name="titleHistoryHabit">تاریخچه انجام عادت</string>
+    <string name="aboutText">عادت طلایی یک همراه روان‌شناختی و کاربردی برای ساختن و پایدار نگه داشتن عادت‌های مثبت در زندگی روزمره‌تان است. بر اساس تحقیقات روان‌شناسی، برای تبدیل یک رفتار به عادت پایدار، لازم است حداقل ۲۱ بار پشت سر هم آن را تکرار کنیم. این اپ به شما کمک می‌کند که این مسیر را با انگیزه، نظم و پیگیری دقیق طی کنید.  چرا این اپلیکیشن مفید است؟ عادت‌های خوب، پایه‌ی موفقیت و رشد شخصی هستند.  پیگیری دقیق باعث می‌شود از مسیر منحرف نشویم.  انگیزه‌ی روزانه، قدرت ادامه دادن را در شما تقویت می‌کند.  📝 فیلدهای موجود در اپلیکیشن و دلیل آن‌ها: عنوان عادت کاری است که می‌خواهید به شکل منظم وارد زندگی‌تان کنید (مثلاً: مطالعه روزانه، ورزش، مدیتیشن و...).  هدف از عادت تعیین هدف باعث می‌شود بدانید چرا این عادت را انتخاب کرده‌اید؛ این موضوع در لحظات بی‌انگیزگی بسیار مؤثر است.  جمله انگیزشی جمله‌ای از خودتان یا نقل‌قول الهام‌بخش که به شما یادآوری کند چرا باید ادامه بدهید.  تعداد انجام موردنیاز (هدف) مشخص می‌کند چند بار باید این عادت را انجام دهید تا تثبیت شود.  حداکثر فاصله مجاز بین انجام‌ها اگر بیشتر از این فاصله بین دو انجام فاصله بیافتد، عادت شکسته شده تلقی می‌شود.  تاریخچه انجام‌ها هر بار که کاری را انجام می‌دهید، ثبت می‌شود تا بتوانید مسیر پیشرفت‌تان را ببینید.</string>
+    <string name="editHabitTitle">عادت خود را ویرایش کن</string>
+</resources>
